@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Day 1 Problems</title>
+    
+</head>
+<body>
+    <script>
+
+        const a = 5;
+        let b = 10;
+        b = b + a;
+        console.log(a, b);
+
+        // const city = "Lima";
+        // let country = "Peru";
+        // country = "Chile";
+        // city = "Santiago";
+
+        let square = (n) => n * n;
+        console.log(square(4));
+
+
+        let fullname = (first, last) => `${first}, ${last}`;
+        console.log(fullname("Lovelace", "Ada"));
+
+
+        let rectangleInfo = (width,height) => `A ${width} X ${height} rectangle has area ${width*height} and perimeter ${2*(width+height)}`;
+        console.log(rectangleInfo(4,5));
+
+        const total = (a, b) => { return a + b };
+
+        console.log(total(3,4));
+
+
+        let makePoint = (x,y) => ({x:x,y:y});
+        console.log(makePoint(4,5));
+
+        const buildRow = (spaces, stars) => `${" ".repeat(spaces)}${"*".repeat(stars)}`;
+        console.log(buildRow(3,1));
+        console.log(buildRow(2,3));
+        console.log(buildRow(1,5));
+        console.log(buildRow(0,7));
+
+
+
+
+        const addExclamation = (text) => `${text}!`;
+        console.log(addExclamation("Hi"));
+        const applyTwice = (fn,value) => fn(fn(value));
+        console.log(applyTwice(addExclamation,"Hi"));
+
+
+
+
+
+    </script>
+</body>
+</html>
