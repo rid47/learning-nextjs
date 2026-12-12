@@ -1,0 +1,109 @@
+<html>
+<head>
+    <title>Problems Day 2</title>
+</head>
+<body>
+<script>
+
+// Your JavaScript code here
+
+// const user = { name: "Asha", role: "developer", age: 28 };
+// const { name: userName, role: userRole, age: userAge, salary = 10000 } = user;
+// console.log(userName, userRole, userAge, salary);
+
+
+// const user  = {
+//     name: "Ridwan",
+//     address: {city: "Lima", country: "Peru"},
+// };
+
+// const {name, address: {city}} = user;
+
+// console.log(name, city);
+
+
+// const user = {name: "Asha", role: "developer", age: 28};
+
+// const describe = ({name, role}) => `${name} works as a ${role}`;
+
+// result= describe(user);
+// console.log(result);
+
+
+// const user = {name: "Asha", role: "developer", age:28};
+
+// const {name,...others} = user;
+
+// console.log(name);
+// console.log(others);
+
+
+
+// Problem 2.1
+
+const book = { title: "Dune", author: "Herbert", year: 1965 };
+const { title, year } = book;
+console.log(title, year);
+console.log(book.pages);
+
+// Problem 2.2
+const product = { id: 7, name: "Lamp", price: 25 };
+const {name, price} = product;
+console.log(`${name} costs $${price}`);
+
+// Problem 2.3
+const settings = { theme: "dark", fontSize: 14};
+const {theme: appTheme, fontSize: size} = settings;
+
+console.log(appTheme, size);
+
+// Problem 2.4
+const config = { host: "localhost" };
+const { host, port = 3000 } = config;
+console.log(host, port);
+const config2 = { host: "example.com", port: 8080 };
+const { host: h2, port: p2 = 3000 } = config2;
+console.log(h2, p2);
+
+// Problem 2.5
+const order = {
+ id: 101,
+ customer: { name: "Asha", address: { city: "Lima" } },
+};
+
+const {customer: {name:customerName, address:{city}}} = order;
+console.log(`${customerName} lives in ${city}`);
+
+
+// Problem 2.6
+
+const intro = ({name,age}) => `${name} is ${age} years old`;
+const person = {name:"Asha", age: 28, role: "developer"};
+console.log(intro(person));
+
+
+// Problem 2.7
+const { id, ...details } = { id: 1, name: "Pen", price: 3 };
+console.log(id);
+console.log(details);
+
+// Poblem 2.8
+const users = [
+ { name: "Asha", role: "admin" },
+ { name: "Ben", role: "user" },
+];
+
+console.log(users[0].name);
+console.log(users[1].role);
+
+
+// Problem 2.9
+const user = { name: "Asha", role: "admin" };
+const { name:fullName, role } = user;
+console.log(fullName, role);
+
+
+
+</script>
+</body>
+</html>
