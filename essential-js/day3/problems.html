@@ -1,0 +1,83 @@
+<html>
+<head>
+    <title>Problems Day 3</title>
+</head>
+<body>
+    javascript
+
+<script>
+
+// conosle.log("Hello World");j
+
+// problem 3.1
+const x = [1, 2];
+const y = [...x, 3, ...x];
+console.log(y);
+
+
+// problem 3.2
+
+const defaults = { theme: "light", size: 14 };
+const a = { ...defaults, size: 18 };
+const b = { size: 18, ...defaults };
+console.log(a);
+console.log(b);
+
+
+// problem 3.3
+console.log([] ? "truthy" : "falsy");
+console.log(0 ? "truthy" : "falsy");
+console.log("0" ? "truthy" : "falsy");
+console.log("" ? "truthy" : "falsy");
+console.log({} ? "truthy" : "falsy");
+
+// problem 3.4
+const base = ["a", "b"];
+const withNew = [...base, "c"];
+const withFirst = ["z", ...base];
+console.log(base);
+console.log(withNew);
+console.log(withFirst);
+
+
+// problem 3.5
+const post = { title: "Hi", tags: ["js"] };
+const addTag = (post, tag) => ({...post,tags:[...post.tags,tag]});
+console.log(addTag(post,"react"));
+console.log(addTag);
+
+// problem 3.6
+let stock = 0;
+let label = stock > 0 ? "In stock": "Sold out";
+console.log(label);
+
+// problem 3.7
+
+let describeTemp = t => `It is ${t} degrees: ${t>=30 ? "hot":"mild"}`;
+
+console.log(describeTemp(35));
+console.log(describeTemp(20));
+
+
+// problem 3.8
+
+const post3_8 = { title: "A", published: true };
+const togglePublished = post => ({...post, published:!post.published, label:!post.published ? "Published":"Draft"});
+console.log(togglePublished(post3_8));
+
+
+// problem 3.9
+const settings = {theme : "dark", font: {size: 14, family: "Arial"}};
+const bigger = {...settings, font: {...settings.font, size:18}};
+// bigger.font.size = 18;
+console.log(settings.font.size);
+console.log(bigger.font.size);
+    
+
+
+
+</script>
+
+</body>
+
+</html>
